@@ -1,0 +1,486 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:2:1-27:12
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:2:1-27:12
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a85e6aa8483909f93a7edd8805cd93ab\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\669507c0819e4ce79124015264be0448\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\283484023810d60072ec9914c4a51d00\workspace\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:15:1-41:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9c759aed2012fe0a1f87b69342a57946\workspace\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cb6a555ed793dff5d4cb26dad6e4f78e\workspace\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b2129df76269e6e95d8192a359828791\workspace\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5344d73dc92034a4abc953ab961456f9\workspace\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b66574bf1f6ea7a0c09f18e8862a3792\workspace\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\587eb3e5928ba04ef074080aa6cb3027\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1ba4581fdd4b891e9a0cba7e7e470ba6\workspace\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\33fc2cff5c191b7a660749f22b70ba40\workspace\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ebc47422cea9f774ed34c0aa22b6f41e\workspace\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\714687884c6ef445cb32cf01cb3cf74e\workspace\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e0174fafb07e139d0662c114b1bfeec7\workspace\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\970f934aaedfeb7db265d587df1e1094\workspace\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\536705537680267c179379abad38e42c\workspace\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9f3eaa5e63cf00fc63ca99e52ab432d5\workspace\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\370119951569dcd4074e64f945361a7b\workspace\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:17:1-29:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7f077a9716f895b0156337f565f06b9b\workspace\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d3f204c0abdceea5a656b32fc8b32921\workspace\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fc1b39757275805d9e6908e5cb0da08c\workspace\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\55e577e9b20e89c6ba9203a2af0419c3\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\575de9b8066d3614b5c8db36c32db12f\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\01e4acba5acfdb6903c65d8819483290\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7c3c6e4bef5ba0e31bf96230241aa59d\workspace\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ec8de9f18d9cc21dd72febb97c1c9513\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cf204a557f887b5e8394526e8d4303b0\workspace\transformed\activity-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1a30c75af32154c218c9542cfe4ba801\workspace\transformed\lifecycle-livedata-core-ktx-2.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b4cfdae6cf34daf06de42317bdb5617a\workspace\transformed\lifecycle-livedata-2.10.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a067cd1ca9c2868eeff192f8e61050a5\workspace\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a2dc559dfc531068a39c4c5d51f8b42f\workspace\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f1a6d6a284d271bbbd72d5332d35e824\workspace\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\527cb2c1ee1a2abe9b677209677e5a32\workspace\transformed\lifecycle-viewmodel-2.10.0\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\66e61dfa81aa2c1c3ba43b223a1b0863\workspace\transformed\lifecycle-viewmodel\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\956ecf482996e55a83a3cfb93af9480e\workspace\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\6bf5bf064071893f2dcac02af92c4f06\workspace\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e51b34609850cf9c6fec7111ef952c8d\workspace\transformed\savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f613874c8860e9fa694efec6f68f6d37\workspace\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\767af4f7881349aa01e48e3893034aff\workspace\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7ac85fb1273740f7a80f61048e627d9d\workspace\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\56c283b340fa21697ccecc38d4e024f8\workspace\transformed\lifecycle-runtime-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b8c71936eea0a503ca8ccf9db1801ffa\workspace\transformed\lifecycle-runtime\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b181d64f64ce373e4a4987f1c254c578\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\922ed45f64a7a1c8bb8078ecdd6b8621\workspace\transformed\datastore-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\17055583e59aeae6d4849c35b01c3eeb\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\79099efcda921e074ff9034bd49134d4\workspace\transformed\datastore-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\35233cebe42467d55d6000a350f7569f\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5c62d401860138ea43aa4653bedfbcca\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\90eda1ccf2bf923eeeef2b1a739bf0c9\workspace\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b3c1900d26148f67116eba9ee08f4fdc\workspace\transformed\activity-1.13.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\3ea473675519b5c7807e6e5134e21567\workspace\transformed\activity-compose-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d64c6ce8ce68c652416920d9584f2778\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f2c13c58b8c85db2e85c5da9c7627612\workspace\transformed\core-ktx-1.18.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\08cceaa02dc80563b75fb4474b603626\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9dc33e2a56d9302952486910b8ac4eae\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\45941af9271d9c20c6f6832130832f0e\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bda76fba539660f7d5c7f5f12ef0fc74\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ff3af51138f55e57a457d227892ff411\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\8435029aa5a829499474587eb7146ead\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bc2e98c8ada4c453a3cc5ecc23e24b22\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\407083313dca966651cd4e6ba8579da0\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\962b075fffae91dc79f8247209e4c334\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:5:5-25:19
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:5:5-25:19
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a85e6aa8483909f93a7edd8805cd93ab\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a85e6aa8483909f93a7edd8805cd93ab\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\283484023810d60072ec9914c4a51d00\workspace\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\283484023810d60072ec9914c4a51d00\workspace\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:22:5-39:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:22:5-27:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5c62d401860138ea43aa4653bedfbcca\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5c62d401860138ea43aa4653bedfbcca\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ff3af51138f55e57a457d227892ff411\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ff3af51138f55e57a457d227892ff411\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:10:9-41
+	android:fullBackupContent
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:8:9-54
+	android:roundIcon
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:13:9-44
+	android:dataExtractionRules
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:7:9-65
+activity#com.example.week7_1.MainActivity
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:14:9-24:20
+	android:label
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:17:13-45
+	android:exported
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:16:13-36
+	android:theme
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:18:13-48
+	android:name
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:15:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:19:13-23:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:22:17-77
+	android:name
+		ADDED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml:22:27-74
+uses-sdk
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a85e6aa8483909f93a7edd8805cd93ab\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a85e6aa8483909f93a7edd8805cd93ab\workspace\transformed\firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\669507c0819e4ce79124015264be0448\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\669507c0819e4ce79124015264be0448\workspace\transformed\firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\283484023810d60072ec9914c4a51d00\workspace\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:19.0.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\283484023810d60072ec9914c4a51d00\workspace\transformed\firebase-auth-interop-19.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:19:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9c759aed2012fe0a1f87b69342a57946\workspace\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9c759aed2012fe0a1f87b69342a57946\workspace\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cb6a555ed793dff5d4cb26dad6e4f78e\workspace\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cb6a555ed793dff5d4cb26dad6e4f78e\workspace\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b2129df76269e6e95d8192a359828791\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b2129df76269e6e95d8192a359828791\workspace\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5344d73dc92034a4abc953ab961456f9\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5344d73dc92034a4abc953ab961456f9\workspace\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b66574bf1f6ea7a0c09f18e8862a3792\workspace\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b66574bf1f6ea7a0c09f18e8862a3792\workspace\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\587eb3e5928ba04ef074080aa6cb3027\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\587eb3e5928ba04ef074080aa6cb3027\workspace\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1ba4581fdd4b891e9a0cba7e7e470ba6\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1ba4581fdd4b891e9a0cba7e7e470ba6\workspace\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\33fc2cff5c191b7a660749f22b70ba40\workspace\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\33fc2cff5c191b7a660749f22b70ba40\workspace\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ebc47422cea9f774ed34c0aa22b6f41e\workspace\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ebc47422cea9f774ed34c0aa22b6f41e\workspace\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\714687884c6ef445cb32cf01cb3cf74e\workspace\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\714687884c6ef445cb32cf01cb3cf74e\workspace\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e0174fafb07e139d0662c114b1bfeec7\workspace\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e0174fafb07e139d0662c114b1bfeec7\workspace\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\970f934aaedfeb7db265d587df1e1094\workspace\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\970f934aaedfeb7db265d587df1e1094\workspace\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\536705537680267c179379abad38e42c\workspace\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\536705537680267c179379abad38e42c\workspace\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9f3eaa5e63cf00fc63ca99e52ab432d5\workspace\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9f3eaa5e63cf00fc63ca99e52ab432d5\workspace\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\370119951569dcd4074e64f945361a7b\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\370119951569dcd4074e64f945361a7b\workspace\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7f077a9716f895b0156337f565f06b9b\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7f077a9716f895b0156337f565f06b9b\workspace\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d3f204c0abdceea5a656b32fc8b32921\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d3f204c0abdceea5a656b32fc8b32921\workspace\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fc1b39757275805d9e6908e5cb0da08c\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fc1b39757275805d9e6908e5cb0da08c\workspace\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\55e577e9b20e89c6ba9203a2af0419c3\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\55e577e9b20e89c6ba9203a2af0419c3\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\575de9b8066d3614b5c8db36c32db12f\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\575de9b8066d3614b5c8db36c32db12f\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\01e4acba5acfdb6903c65d8819483290\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\01e4acba5acfdb6903c65d8819483290\workspace\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7c3c6e4bef5ba0e31bf96230241aa59d\workspace\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7c3c6e4bef5ba0e31bf96230241aa59d\workspace\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ec8de9f18d9cc21dd72febb97c1c9513\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ec8de9f18d9cc21dd72febb97c1c9513\workspace\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cf204a557f887b5e8394526e8d4303b0\workspace\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\cf204a557f887b5e8394526e8d4303b0\workspace\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1a30c75af32154c218c9542cfe4ba801\workspace\transformed\lifecycle-livedata-core-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1a30c75af32154c218c9542cfe4ba801\workspace\transformed\lifecycle-livedata-core-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b4cfdae6cf34daf06de42317bdb5617a\workspace\transformed\lifecycle-livedata-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b4cfdae6cf34daf06de42317bdb5617a\workspace\transformed\lifecycle-livedata-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a067cd1ca9c2868eeff192f8e61050a5\workspace\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a067cd1ca9c2868eeff192f8e61050a5\workspace\transformed\lifecycle-viewmodel-ktx-2.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a2dc559dfc531068a39c4c5d51f8b42f\workspace\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\a2dc559dfc531068a39c4c5d51f8b42f\workspace\transformed\lifecycle-livedata-core-2.10.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f1a6d6a284d271bbbd72d5332d35e824\workspace\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f1a6d6a284d271bbbd72d5332d35e824\workspace\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\527cb2c1ee1a2abe9b677209677e5a32\workspace\transformed\lifecycle-viewmodel-2.10.0\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\527cb2c1ee1a2abe9b677209677e5a32\workspace\transformed\lifecycle-viewmodel-2.10.0\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\66e61dfa81aa2c1c3ba43b223a1b0863\workspace\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\66e61dfa81aa2c1c3ba43b223a1b0863\workspace\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\956ecf482996e55a83a3cfb93af9480e\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\956ecf482996e55a83a3cfb93af9480e\workspace\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\6bf5bf064071893f2dcac02af92c4f06\workspace\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\6bf5bf064071893f2dcac02af92c4f06\workspace\transformed\savedstate-ktx-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e51b34609850cf9c6fec7111ef952c8d\workspace\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\e51b34609850cf9c6fec7111ef952c8d\workspace\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f613874c8860e9fa694efec6f68f6d37\workspace\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f613874c8860e9fa694efec6f68f6d37\workspace\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\767af4f7881349aa01e48e3893034aff\workspace\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\767af4f7881349aa01e48e3893034aff\workspace\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7ac85fb1273740f7a80f61048e627d9d\workspace\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\7ac85fb1273740f7a80f61048e627d9d\workspace\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\56c283b340fa21697ccecc38d4e024f8\workspace\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\56c283b340fa21697ccecc38d4e024f8\workspace\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b8c71936eea0a503ca8ccf9db1801ffa\workspace\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b8c71936eea0a503ca8ccf9db1801ffa\workspace\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b181d64f64ce373e4a4987f1c254c578\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b181d64f64ce373e4a4987f1c254c578\workspace\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\922ed45f64a7a1c8bb8078ecdd6b8621\workspace\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\922ed45f64a7a1c8bb8078ecdd6b8621\workspace\transformed\datastore-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\17055583e59aeae6d4849c35b01c3eeb\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\17055583e59aeae6d4849c35b01c3eeb\workspace\transformed\datastore-preferences-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\79099efcda921e074ff9034bd49134d4\workspace\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\79099efcda921e074ff9034bd49134d4\workspace\transformed\datastore-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\35233cebe42467d55d6000a350f7569f\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\35233cebe42467d55d6000a350f7569f\workspace\transformed\datastore-preferences-release\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5c62d401860138ea43aa4653bedfbcca\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5c62d401860138ea43aa4653bedfbcca\workspace\transformed\play-services-tasks-18.4.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\90eda1ccf2bf923eeeef2b1a739bf0c9\workspace\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\90eda1ccf2bf923eeeef2b1a739bf0c9\workspace\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b3c1900d26148f67116eba9ee08f4fdc\workspace\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b3c1900d26148f67116eba9ee08f4fdc\workspace\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\3ea473675519b5c7807e6e5134e21567\workspace\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\3ea473675519b5c7807e6e5134e21567\workspace\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d64c6ce8ce68c652416920d9584f2778\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\d64c6ce8ce68c652416920d9584f2778\workspace\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f2c13c58b8c85db2e85c5da9c7627612\workspace\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\f2c13c58b8c85db2e85c5da9c7627612\workspace\transformed\core-ktx-1.18.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\08cceaa02dc80563b75fb4474b603626\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\08cceaa02dc80563b75fb4474b603626\workspace\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9dc33e2a56d9302952486910b8ac4eae\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\9dc33e2a56d9302952486910b8ac4eae\workspace\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\45941af9271d9c20c6f6832130832f0e\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\45941af9271d9c20c6f6832130832f0e\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bda76fba539660f7d5c7f5f12ef0fc74\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bda76fba539660f7d5c7f5f12ef0fc74\workspace\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ff3af51138f55e57a457d227892ff411\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\ff3af51138f55e57a457d227892ff411\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\8435029aa5a829499474587eb7146ead\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\8435029aa5a829499474587eb7146ead\workspace\transformed\firebase-components-19.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bc2e98c8ada4c453a3cc5ecc23e24b22\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\bc2e98c8ada4c453a3cc5ecc23e24b22\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\407083313dca966651cd4e6ba8579da0\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\407083313dca966651cd4e6ba8579da0\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\962b075fffae91dc79f8247209e4c334\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\962b075fffae91dc79f8247209e4c334\workspace\transformed\protolite-well-known-types-18.0.1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:10:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\407083313dca966651cd4e6ba8579da0\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.62.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\407083313dca966651cd4e6ba8579da0\workspace\transformed\grpc-android-1.62.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:10:22-76
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:11:5-67
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:11:22-64
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:16:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:15:13-84
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:26.2.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\54602d3a77ee3ee07740aff6d0458461\workspace\transformed\firebase-firestore-26.2.0\AndroidManifest.xml:21:17-111
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fbdcd70729d106bb53d83bae3e254f25\workspace\transformed\play-services-base-18.9.0\AndroidManifest.xml:20:19-85
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.0.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\1d7a36a261afb2ab5af8a7376f9b7890\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:23:9-26:79
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:25:13-36
+	android:theme
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:26:13-76
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\199404f3f9d3c88c709672686b8a72cf\workspace\transformed\ui-test-manifest-1.9.2\AndroidManifest.xml:24:13-63
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.2] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\4d9f63f2a0a88baaa4054c4b8fa004b9\workspace\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\5783e31295148650c9322b6028680c9d\workspace\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\b23271ce5946e827428eb9dcb8d8d5da\workspace\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+permission#com.example.week7_1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.week7_1.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.18.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\219ccbd2fa7a7d4100428dd7489e76a0\workspace\transformed\core-1.18.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\917d0c8dc77f7eea24132a5de78f5e85\workspace\transformed\lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\0c970dfa8c3f4467f1615299bbe412e2\workspace\transformed\play-services-basement-18.9.0\AndroidManifest.xml:22:13-58
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Hamer\.gradle\caches\9.3.1\transforms\fcee342e209ade254a84435b1190819f\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

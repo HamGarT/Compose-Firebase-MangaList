@@ -1,0 +1,8 @@
+com.example.week7_1.app-pngs-0 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\generated\res\pngs\debug
+com.example.week7_1.app-res-1 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\generated\res\processDebugGoogleServices
+com.example.week7_1.app-updated_navigation_xml-2 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\generated\updated_navigation_xml\debug
+com.example.week7_1.app-packageDebugResources-3 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.week7_1.app-packageDebugResources-4 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.week7_1.app-debug-5 C:\Users\Hamer\AndroidStudioProjects\week71\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.week7_1.app-debug-6 C:\Users\Hamer\AndroidStudioProjects\week71\app\src\debug\res
+com.example.week7_1.app-main-7 C:\Users\Hamer\AndroidStudioProjects\week71\app\src\main\res
